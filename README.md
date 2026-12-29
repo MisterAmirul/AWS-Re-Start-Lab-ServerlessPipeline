@@ -71,12 +71,12 @@ Hands-on lab building an automated, event-driven serverless reporting pipeline o
 <img width="1909" height="971" alt="PP" src="https://github.com/user-attachments/assets/b9825e35-fa31-4549-a8b0-d89970229879" />
 <br><br>
 
-17. Added the `EventBridge (CloudWatch Events)` trigger `salesAnalysisReportDailyTrigger` (`Rule state: ENABLED`) to invoke the report on a Mon–Sat cron schedule (`cron(35 6 ? * MON-SAT *)` for testing; `cron(0 20 ? * MON-SAT *)` for 8 PM UTC production).
-<img width="1909" height="971" alt="QQ" src="https://github.com/user-attachments/assets/cf77ebff-adaa-4acf-bc05-2c542b9b6890" />
+17. Verified the **Daily Sales Analysis Report** email arrived from `SARTopic` at **2:26 PM** after the manual `SARTestEvent` run, displaying **Product Group: Pastries — Strawberry Tart: 4**.
+<img width="550" height="550" alt="RR" src="https://github.com/user-attachments/assets/e94b9e88-ea8f-41b4-86ad-49c498a8b63f" />
 <br><br>
 
 18. Added the `EventBridge (CloudWatch Events)` trigger `salesAnalysisReportDailyTrigger` (`Rule state: ENABLED`) to invoke the report on a Mon–Sat cron schedule (`cron(35 6 ? * MON-SAT *)` for testing; `cron(0 20 ? * MON-SAT *)` for 8 PM UTC production).
-<img width="550" height="550" alt="RR" src="https://github.com/user-attachments/assets/e94b9e88-ea8f-41b4-86ad-49c498a8b63f" />
+<img width="1909" height="971" alt="QQ" src="https://github.com/user-attachments/assets/cf77ebff-adaa-4acf-bc05-2c542b9b6890" />
 <br><br>
 
 19. Confirmed the automated **Daily Sales Analysis Report** email arrived right on schedule at **Dec 26, 2026 at 2:35 PM MYT** (`06:35 UTC`), proving the full EventBridge → Lambda → VPC/DB → SNS pipeline end to end.
