@@ -76,11 +76,11 @@ Hands-on lab building an automated, event-driven serverless reporting pipeline o
 <br><br>
 
 18. Added the `EventBridge (CloudWatch Events)` trigger `salesAnalysisReportDailyTrigger` (`Rule state: ENABLED`) to invoke the report on a Mon–Sat cron schedule (`cron(35 6 ? * MON-SAT *)` for testing; `cron(0 20 ? * MON-SAT *)` for 8 PM UTC production).
-<img width="980" height="550" alt="RR" src="https://github.com/user-attachments/assets/e94b9e88-ea8f-41b4-86ad-49c498a8b63f" />
+<img width="550" height="550" alt="RR" src="https://github.com/user-attachments/assets/e94b9e88-ea8f-41b4-86ad-49c498a8b63f" />
 <br><br>
 
 19. Confirmed the automated **Daily Sales Analysis Report** email arrived right on schedule at **Dec 26, 2026 at 2:35 PM MYT** (`06:35 UTC`), proving the full EventBridge → Lambda → VPC/DB → SNS pipeline end to end.
-<img width="980" height="550" alt="SS" src="https://github.com/user-attachments/assets/6f848acf-edc9-43e5-a980-ba46fbd0d0e6" />
+<img width="550" height="550" alt="SS" src="https://github.com/user-attachments/assets/6f848acf-edc9-43e5-a980-ba46fbd0d0e6" />
 <br><br>
 
 
