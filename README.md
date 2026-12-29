@@ -1,6 +1,12 @@
 # AWS-Re-Start-Lab-ServerlessPipeline
+Hands-on lab building an automated, event-driven serverless reporting pipeline on AWS using Amazon EventBridge, two AWS Lambda functions (with a custom Layer and VPC access), AWS Systems Manager Parameter Store, an EC2 MariaDB/MySQL database, and Amazon SNS.
+
+**Services used:** AWS Lambda (Event Functions) · Lambda Layers · Amazon EventBridge · Amazon SNS · AWS IAM · Amazon VPC · EC2 (LAMP / MariaDB) · Systems Manager Parameter Store · CloudWatch Logs
+
+> **Note:** This is a documentation-only portfolio walkthrough (no application source code posted). Screenshots are ordered chronologically from initial architecture to final trigger validat
 
 ---
+
 1.testA
 <img width="756" height="410" alt="AA" src="https://github.com/user-attachments/assets/ebadc98a-9606-4145-a8c4-8722cfdda04b" />
 
