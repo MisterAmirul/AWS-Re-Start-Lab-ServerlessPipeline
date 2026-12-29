@@ -3,7 +3,10 @@ Hands-on lab building an automated, event-driven serverless reporting pipeline o
 
 **Services used:** AWS Lambda (Event Functions) · Lambda Layers · Amazon EventBridge · Amazon SNS · AWS IAM · Amazon VPC · EC2 (LAMP / MariaDB) · Systems Manager Parameter Store · CloudWatch Logs
 
-> **Note:** This is a documentation-only portfolio walkthrough (no application source code posted). Screenshots are ordered chronologically from initial architecture to final trigger validat
+> **Program:** AWS re/Start (Cohort 5) — Organized by **Forward College**  
+> **Lab:** Lab 178 — Working with AWS Lambda (Automated Daily Sales Report)  
+> **Completed:** December 2026 | **Region:** `us-west-2` (Oregon)  
+> **Note:** Documentation-only portfolio walkthrough (no source code posted).
 
 ---
 
