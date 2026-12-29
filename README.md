@@ -49,9 +49,33 @@
 <img width="1881" height="976" alt="LL" src="https://github.com/user-attachments/assets/546b299b-4c73-4ff4-ad73-406742e58629" />
 
 
-13.testd
-![Uploaddding MM.png…]()
+13.test
+<img width="1891" height="976" alt="MM" src="https://github.com/user-attachments/assets/d1bbb4c9-cc3d-4008-a622-1845c563b705" />
 
+
+14.test
+<img width="1909" height="971" alt="N" src="https://github.com/user-attachments/assets/8c3bfc53-127a-4f04-b669-4b6a17fdbdcd" />
+
+
+15.test
+<img width="1909" height="971" alt="OO" src="https://github.com/user-attachments/assets/297c5c28-d1c9-4b4f-b0e8-d713af76366d" />
+
+
+16.test
+<img width="1909" height="971" alt="PP" src="https://github.com/user-attachments/assets/b9825e35-fa31-4549-a8b0-d89970229879" />
+
+
+17.test
+<img width="1909" height="971" alt="QQ" src="https://github.com/user-attachments/assets/cf77ebff-adaa-4acf-bc05-2c542b9b6890" />
+
+
+
+18.test
+<img width="1183" height="2560" alt="RR" src="https://github.com/user-attachments/assets/e94b9e88-ea8f-41b4-86ad-49c498a8b63f" />
+
+
+19.test
+<img width="1183" height="2560" alt="SS" src="https://github.com/user-attachments/assets/6f848acf-edc9-43e5-a980-ba46fbd0d0e6" />
 
 
 
